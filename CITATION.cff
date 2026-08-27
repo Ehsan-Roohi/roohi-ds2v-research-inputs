@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these archived DS2V input cases, cite this repository and the relevant associated paper."
+title: "DS2V research input cases"
+type: dataset
+authors:
+  - family-names: Roohi
+    given-names: Ehsan
+repository-code: "https://github.com/Ehsan-Roohi/roohi-ds2v-research-inputs"
+version: 0.1.0
+date-released: 2026-08-27
